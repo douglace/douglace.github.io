@@ -1,51 +1,51 @@
 {
-  "version": "0.3.54",
+  "version": "0.3.55",
   "notes": "Internal build. Public release at velko-pos-releases.",
-  "pub_date": "2026-12-16T20:11:33.571Z",
+  "pub_date": "2026-12-16T22:45:04.064Z",
   "platforms": {
     "linux-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSeXovZndzamRmREV0QWt3VXFwL0lFUWVqaEhvMXh4eWdqQXA0OGl5VDNsb1F0REVnMlBaM29GVUVsL1VnK3dYanJzUURUS2V4cElwRmw3RGNlVlpZVnBxMWhqVW5NaVFVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDQzMTI0CWZpbGU6VmVsa28gUE9TXzAuMy41NF9hbWQ2NC5BcHBJbWFnZQplN2pOeG55Ylp5NDB5YTA2TmtHaWUrRGdtWHM3cVpRakRROVVoT3d4VFQ5RlZxTldHYnh4MzF0b1Z3YjBjTDhlajhTKzdZVFYrRjJYVkcvazVUTW5EUT09Cg==",
-      "url": "https://github.com/douglace/velko-pos-releases/releases/download/desktop-v0.3.54/Velko.POS_0.3.54_amd64.AppImage"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSeXovZndzamRmREZBSUJGZ1dDMFMyQlNwS0xaWEZkekV5Mi9wMlhnQ2VDZncwKzBmYmJ0RzhyajBSMmFhK3o2V2xJNkZkZEVXa0lScVpwQ2s5STdqT0lFaGF3dk1PUEFRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDU5NjI4CWZpbGU6VmVsa28gUE9TXzAuMy41NV9hbWQ2NC5BcHBJbWFnZQpRNWJXVld3NkJ1ak5VMDVIR1BPajdSalNxOGVmQ05TdXdTK1BnVE4vWVlWem93c3dQR29WUWtTMHFHYWlRMVRlSEt0YmVhNk9idUR0bGUvSVBLSmlCZz09Cg==",
+      "url": "https://github.com/douglace/velko-pos-releases/releases/download/desktop-v0.3.55/Velko.POS_0.3.55_amd64.AppImage"
     },
     "linux-x86_64-appimage": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSeXovZndzamRmREV0QWt3VXFwL0lFUWVqaEhvMXh4eWdqQXA0OGl5VDNsb1F0REVnMlBaM29GVUVsL1VnK3dYanJzUURUS2V4cElwRmw3RGNlVlpZVnBxMWhqVW5NaVFVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDQzMTI0CWZpbGU6VmVsa28gUE9TXzAuMy41NF9hbWQ2NC5BcHBJbWFnZQplN2pOeG55Ylp5NDB5YTA2TmtHaWUrRGdtWHM3cVpRakRROVVoT3d4VFQ5RlZxTldHYnh4MzF0b1Z3YjBjTDhlajhTKzdZVFYrRjJYVkcvazVUTW5EUT09Cg==",
-      "url": "https://github.com/douglace/velko-pos-releases/releases/download/desktop-v0.3.54/Velko.POS_0.3.54_amd64.AppImage"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSeXovZndzamRmREZBSUJGZ1dDMFMyQlNwS0xaWEZkekV5Mi9wMlhnQ2VDZncwKzBmYmJ0RzhyajBSMmFhK3o2V2xJNkZkZEVXa0lScVpwQ2s5STdqT0lFaGF3dk1PUEFRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDU5NjI4CWZpbGU6VmVsa28gUE9TXzAuMy41NV9hbWQ2NC5BcHBJbWFnZQpRNWJXVld3NkJ1ak5VMDVIR1BPajdSalNxOGVmQ05TdXdTK1BnVE4vWVlWem93c3dQR29WUWtTMHFHYWlRMVRlSEt0YmVhNk9idUR0bGUvSVBLSmlCZz09Cg==",
+      "url": "https://github.com/douglace/velko-pos-releases/releases/download/desktop-v0.3.55/Velko.POS_0.3.55_amd64.AppImage"
     },
     "linux-x86_64-deb": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSeXovZndzamRmRERtZkxjZUZJV0gyVXgyd0VZZGJqOUpOK3d4ZVpGbDd4Vm5wMHVoSUYranlGTnMrZGZDSFlOWjdnSkswWDMzZzJFd201UHU4M3VWN0gwaFUvY3hnV0FBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDQzMTI0CWZpbGU6VmVsa28gUE9TXzAuMy41NF9hbWQ2NC5kZWIKN0w0L0crdXF3dEFyRHlkdGJOaXVrdjVSQzQwQXI5SnQxb0g3dGhBVnpXMmZuQWd6Vm5ja0tTUCs2cEJRNDhJTEQxTW9Wa3hsY1o1UTRJNjNGcVd6RFE9PQo=",
-      "url": "https://github.com/douglace/velko-pos-releases/releases/download/desktop-v0.3.54/Velko.POS_0.3.54_amd64.deb"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSeXovZndzamRmREVaTGFTMko4MGVOSFFFWVg2NnVWN24wVU4xbWVVWmNaZlhxRUhRQjg3bzJncHhCTEtRcmdZbzJ3NitySitpdi9ROXk2eFdnNHZZNitTVFNnOXhxeUFZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDU5NjI4CWZpbGU6VmVsa28gUE9TXzAuMy41NV9hbWQ2NC5kZWIKOCtJWmJNTGRXUTZSQzd3WHN6VHUxWHRGQUhBTEJJaGY1Z0tVdHozMngzY0NiUnF1dDBhalZLNXVXd1d5UXo0NzExc1VvMEx1VklXUDNsbkNIOXAyRHc9PQo=",
+      "url": "https://github.com/douglace/velko-pos-releases/releases/download/desktop-v0.3.55/Velko.POS_0.3.55_amd64.deb"
     },
     "linux-x86_64-rpm": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSeXovZndzamRmRE9mSmFIMTloN2l0c3VKNERXZFNTbzd4dmdFYVp5MVBLbGZrdHJKdm9jL0IwaktHQXpDeUJYQ0ZpSmRib0ZHUzcyYy9zaFNJQXd4bTdTOGtlTGlBQUE4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDQzMTI0CWZpbGU6VmVsa28gUE9TLTAuMy41NC0xLng4Nl82NC5ycG0KY0VKY2tNazBmQ3F4MXRQWENFNE5NY25lWXNFMEdYM1duenpkbGd6bHVHT3N1OVNsRHhMSm5xa0Q1N3Jjc1ByMy9yOUo3L1UzYUFDUUVkYzRIUTZzQmc9PQo=",
-      "url": "https://github.com/douglace/velko-pos-releases/releases/download/desktop-v0.3.54/Velko.POS-0.3.54-1.x86_64.rpm"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSeXovZndzamRmREswVndEZzV5eTh0ZzY0Vm9nOFlaUVhVU2puSFQvdDBQdFN0NXh1R3d5a000bXNCYTRvYnBsQWhnOFQxR0JIRjJRN3B0c3RYaEFNL2g1MlBpU0p3dkFBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDU5NjI4CWZpbGU6VmVsa28gUE9TLTAuMy41NS0xLng4Nl82NC5ycG0KK3lGdFVvRnduNzFrdHd5YUNoenVEU0g2VHVWZVZTTnJqQ21FZTg4UmVuSW9FWUprL1RKSDZSZXkvK3JPeTJjbE9NOFltZGhTaXdKRm0zUktFelJTREE9PQo=",
+      "url": "https://github.com/douglace/velko-pos-releases/releases/download/desktop-v0.3.55/Velko.POS-0.3.55-1.x86_64.rpm"
     },
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSeXovZndzamRmREU2ZUlqc3YzY0hST24wSm42ZUtLVy9qUThTeXVaaVE2SHZPVklwcnIxRHRORjdxU2NWaVhGZVNEUXVidVhiWW5vYWVDL0tibVNQT3pWcG90WldnUlFvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDQ0NzU3CWZpbGU6VmVsa28gUE9TXzAuMy41NF94NjRfZW4tVVMubXNpCkoxTkJPU2pCclJDRjlFWE92TGdRRERLYU1JR2hrOXVFMm1ndEI3eHI1aTB2Z2FjVDJjSWdwbUx0SXNLTVd4N0EwZk5qZm4xa0JRUU5Gc2tJOVQxYUJBPT0K",
-      "url": "https://github.com/douglace/velko-pos-releases/releases/download/desktop-v0.3.54/Velko.POS_0.3.54_x64_en-US.msi"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSeXovZndzamRmREVPdUtxa3NRbXNoNzJld045SC8ydFNLYkVLUURZTXIwVUw5VUpaNjZabnpybnlkaU9JaUN0NlQxOGhaalhZajVsOTA5TG1uZlRJYU1uTXF6Ulp6b2cwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDYwMzg4CWZpbGU6VmVsa28gUE9TXzAuMy41NV94NjRfZW4tVVMubXNpCmRUNDZjNEZrOXh5NklwZzFKSDdwajF5NUsyQlA3RGl6cTNHLy9zVys3NWJSS2h3djdzdFFEdnJSNU1jcWQybkY2UWZLdTZXcEcvQ3pvbDlFWW5vWER3PT0K",
+      "url": "https://github.com/douglace/velko-pos-releases/releases/download/desktop-v0.3.55/Velko.POS_0.3.55_x64_en-US.msi"
     },
     "windows-x86_64-msi": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSeXovZndzamRmREU2ZUlqc3YzY0hST24wSm42ZUtLVy9qUThTeXVaaVE2SHZPVklwcnIxRHRORjdxU2NWaVhGZVNEUXVidVhiWW5vYWVDL0tibVNQT3pWcG90WldnUlFvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDQ0NzU3CWZpbGU6VmVsa28gUE9TXzAuMy41NF94NjRfZW4tVVMubXNpCkoxTkJPU2pCclJDRjlFWE92TGdRRERLYU1JR2hrOXVFMm1ndEI3eHI1aTB2Z2FjVDJjSWdwbUx0SXNLTVd4N0EwZk5qZm4xa0JRUU5Gc2tJOVQxYUJBPT0K",
-      "url": "https://github.com/douglace/velko-pos-releases/releases/download/desktop-v0.3.54/Velko.POS_0.3.54_x64_en-US.msi"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSeXovZndzamRmREVPdUtxa3NRbXNoNzJld045SC8ydFNLYkVLUURZTXIwVUw5VUpaNjZabnpybnlkaU9JaUN0NlQxOGhaalhZajVsOTA5TG1uZlRJYU1uTXF6Ulp6b2cwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDYwMzg4CWZpbGU6VmVsa28gUE9TXzAuMy41NV94NjRfZW4tVVMubXNpCmRUNDZjNEZrOXh5NklwZzFKSDdwajF5NUsyQlA3RGl6cTNHLy9zVys3NWJSS2h3djdzdFFEdnJSNU1jcWQybkY2UWZLdTZXcEcvQ3pvbDlFWW5vWER3PT0K",
+      "url": "https://github.com/douglace/velko-pos-releases/releases/download/desktop-v0.3.55/Velko.POS_0.3.55_x64_en-US.msi"
     },
     "windows-x86_64-nsis": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSeXovZndzamRmREYrQ2t1WEVRSzdRNnB3SW94L1FUdnNyeEJDcncxQk9USTF6MjRtYWZEY29PLzZNVHVTU0Focm5JSFpRakFINFA2S0lUbjdnOVIzM2NZYjBzbnIzNVFBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDQ0NzU3CWZpbGU6VmVsa28gUE9TXzAuMy41NF94NjQtc2V0dXAuZXhlCmoxcFYxT1NIZG55bEhLcVJMLzdWSHpGQjhkL1JMMWJmcHRtcjVNRUxubFkxZ0lZRm1VSXZGTC9mbEs5MEJaZUlVZWlwZExxbFdRc0I5YzgyUk5sb0FBPT0K",
-      "url": "https://github.com/douglace/velko-pos-releases/releases/download/desktop-v0.3.54/Velko.POS_0.3.54_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSeXovZndzamRmREFJQTlTMHJLdEk5Ym5tRTN6QkU2S0JCZGVIRmxlbWxCT3hycDNzaERkb29qNWVvS1I1QXJnUFp5Wm1SUEZQemhiSFZmWmhCVFBvZk1UekxTaXFvaEFRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDYwMzg4CWZpbGU6VmVsa28gUE9TXzAuMy41NV94NjQtc2V0dXAuZXhlCjB1V0VndkliS1JvbEFCLzNHTmxPUy9uYTFuaTZjMEJHUEcyejAybzlONUNidWprbjZFSVc4dUZWakJvMm0xV3IyNEpQVDhvUVJldTBaZThIdUtXdUFnPT0K",
+      "url": "https://github.com/douglace/velko-pos-releases/releases/download/desktop-v0.3.55/Velko.POS_0.3.55_x64-setup.exe"
     },
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSeXovZndzamRmRERHOUpmdG82OGlxcE9YMWhuZ2NKMm9IQXN0bGhmNms5SGN2VmxmYnN6Q3c3a2lreTJVaGg4NHVod2ZKVDJ0TU0zOVh1MGJDMGxRdmgwcFVyVk9yTmdvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDUxNTE2CWZpbGU6VmVsa28gUE9TLmFwcC50YXIuZ3oKOFVjRVJ6NjhITmZuY253dnFJVEI1SDNUWTlZTmNEWVlTT2pyMDQ5Q3I3bWRLbEtscnRJQmkvVGc0WDJ6R2VlS3kyRTYvMk5wSGdaOWovdnhWejNvQ3c9PQo=",
-      "url": "https://github.com/douglace/velko-pos-releases/releases/download/desktop-v0.3.54/Velko.POS_aarch64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSeXovZndzamRmRENXS2N2bFZhT2tPeTcyRjlydTJJWThrNjFIZTh3RzFTUm5HREhwQ2lxWk1zNHFnSzJOM1VoUFNRUTY2L2toeTJuRU9RNjVsV2xaQmVYT2x5VzRHc1E0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDYwNzExCWZpbGU6VmVsa28gUE9TLmFwcC50YXIuZ3oKNWtkeVE3aWI5VjZFTWFJcU9xVXNrWXM3dGxRRlZqTElVSXdDZTM2V1NvWnk0ZnZJSGdMVlQ4TVhGNTRjRWdSeXE2QWFxSUZjNFVQV0lvMTBNNkRFQ0E9PQo=",
+      "url": "https://github.com/douglace/velko-pos-releases/releases/download/desktop-v0.3.55/Velko.POS_aarch64.app.tar.gz"
     },
     "darwin-aarch64-app": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSeXovZndzamRmRERHOUpmdG82OGlxcE9YMWhuZ2NKMm9IQXN0bGhmNms5SGN2VmxmYnN6Q3c3a2lreTJVaGg4NHVod2ZKVDJ0TU0zOVh1MGJDMGxRdmgwcFVyVk9yTmdvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDUxNTE2CWZpbGU6VmVsa28gUE9TLmFwcC50YXIuZ3oKOFVjRVJ6NjhITmZuY253dnFJVEI1SDNUWTlZTmNEWVlTT2pyMDQ5Q3I3bWRLbEtscnRJQmkvVGc0WDJ6R2VlS3kyRTYvMk5wSGdaOWovdnhWejNvQ3c9PQo=",
-      "url": "https://github.com/douglace/velko-pos-releases/releases/download/desktop-v0.3.54/Velko.POS_aarch64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSeXovZndzamRmRENXS2N2bFZhT2tPeTcyRjlydTJJWThrNjFIZTh3RzFTUm5HREhwQ2lxWk1zNHFnSzJOM1VoUFNRUTY2L2toeTJuRU9RNjVsV2xaQmVYT2x5VzRHc1E0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDYwNzExCWZpbGU6VmVsa28gUE9TLmFwcC50YXIuZ3oKNWtkeVE3aWI5VjZFTWFJcU9xVXNrWXM3dGxRRlZqTElVSXdDZTM2V1NvWnk0ZnZJSGdMVlQ4TVhGNTRjRWdSeXE2QWFxSUZjNFVQV0lvMTBNNkRFQ0E9PQo=",
+      "url": "https://github.com/douglace/velko-pos-releases/releases/download/desktop-v0.3.55/Velko.POS_aarch64.app.tar.gz"
     },
     "darwin-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSeXovZndzamRmRE15UzhSWE1pNG1neDRoaGROMUJNd1NxWHhlRkZZemZvRCtoOVdSVHRHM0N5dGNja0x6NHdpcElDYVJlNU5Xb1JCMUdYeStucm9oWkdrYTNyM2VJRUE4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDUxODg1CWZpbGU6VmVsa28gUE9TLmFwcC50YXIuZ3oKcDhIMk9uWVVVTG56UkthbXBudjBOOTU3NTB1V3hiTzhEaUg3TU1KTDRTNk5ITm1ESFVaL2pOQkpEQ3ZHcXpDUHhPbnRGd1dmQXV5VVB0dDIrMnBKRHc9PQo=",
-      "url": "https://github.com/douglace/velko-pos-releases/releases/download/desktop-v0.3.54/Velko.POS_x64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSeXovZndzamRmRFBCR2FlUVlJQktiVlVMNE1xYldYMUpPbG81NEFqS1ZWeEJkUzVmbEJYRjlRVy9VWUZ2dTdrNTJMZW1NUW1kbDllMXlKdDdaaUo0NkdzMVdja0MyU2dJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDYxMDk2CWZpbGU6VmVsa28gUE9TLmFwcC50YXIuZ3oKcEhzZ3lYaEVpUzJtc2NPZllCYUFORFl4TzhUd0h2WWRLZkZWSHQwQWIwNG5Ba3MvQk9oRGhKNm1oS0FuZW5JaGJyNktDVDlFT0dWR21PK1V5d250QkE9PQo=",
+      "url": "https://github.com/douglace/velko-pos-releases/releases/download/desktop-v0.3.55/Velko.POS_x64.app.tar.gz"
     },
     "darwin-x86_64-app": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSeXovZndzamRmRE15UzhSWE1pNG1neDRoaGROMUJNd1NxWHhlRkZZemZvRCtoOVdSVHRHM0N5dGNja0x6NHdpcElDYVJlNU5Xb1JCMUdYeStucm9oWkdrYTNyM2VJRUE4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDUxODg1CWZpbGU6VmVsa28gUE9TLmFwcC50YXIuZ3oKcDhIMk9uWVVVTG56UkthbXBudjBOOTU3NTB1V3hiTzhEaUg3TU1KTDRTNk5ITm1ESFVaL2pOQkpEQ3ZHcXpDUHhPbnRGd1dmQXV5VVB0dDIrMnBKRHc9PQo=",
-      "url": "https://github.com/douglace/velko-pos-releases/releases/download/desktop-v0.3.54/Velko.POS_x64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSeXovZndzamRmRFBCR2FlUVlJQktiVlVMNE1xYldYMUpPbG81NEFqS1ZWeEJkUzVmbEJYRjlRVy9VWUZ2dTdrNTJMZW1NUW1kbDllMXlKdDdaaUo0NkdzMVdja0MyU2dJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDYxMDk2CWZpbGU6VmVsa28gUE9TLmFwcC50YXIuZ3oKcEhzZ3lYaEVpUzJtc2NPZllCYUFORFl4TzhUd0h2WWRLZkZWSHQwQWIwNG5Ba3MvQk9oRGhKNm1oS0FuZW5JaGJyNktDVDlFT0dWR21PK1V5d250QkE9PQo=",
+      "url": "https://github.com/douglace/velko-pos-releases/releases/download/desktop-v0.3.55/Velko.POS_x64.app.tar.gz"
     }
   }
 }
